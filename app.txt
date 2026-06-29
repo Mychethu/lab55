@@ -1,1 +1,2 @@
 "Devops Lab5 details" 
+"Pipeline trigger test" 
